@@ -4,6 +4,8 @@
 > **Mensaje central:** *«El oficio se aprende con las manos»*  
 > **Oferta Admisión 2027:** Matrícula gratis + 10% de descuento en el arancel total · **WhatsApp Admisión:** `+56 9 7126 6207`
 
+### 🌐 👉 [**ABRIR PANEL WEB INTERACTIVO PARA EL EQUIPO**](https://crdiazu.github.io/instituto-sm-marketing/) 👈
+
 ![Inicio](https://img.shields.io/badge/Lanzamiento-Vie_11%2F12_Noche-092A9E?style=for-the-badge)
 ![Cierre](https://img.shields.io/badge/Cierre_Sorteo-Vie_18%2F12_23%3A59-6274A4?style=for-the-badge)
 ![Sorteo Live](https://img.shields.io/badge/Sorteo_en_Vivo-S%C3%A1b_19%2F12-0E4B63?style=for-the-badge)
