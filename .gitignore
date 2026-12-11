@@ -1,0 +1,8 @@
+# Ignorar todos los archivos locales de la bóveda de Obsidian por seguridad
+*
+
+# Permitir únicamente los archivos del repositorio de Marketing ISM 2027
+!.gitignore
+!README.md
+!index.html
+!Plan_Marketing_ISM_Admision_2027.md
