@@ -27,8 +27,8 @@ flowchart LR
 | Rol | Responsable | Qué sí hace | Qué NO hace |
 | :--- | :--- | :--- | :--- |
 | 🎨 **Diseño** | **Pía** | Diseña piezas en Canva, prepara historias, Destacada «Beca», cuenta regresiva (16–18/12) y pieza del ganador/a. | No programa pauta ni responde mensajes comerciales. |
-| ⚙️ **TI & Marketing** | **Cristian** | Programa contenido en **Meta Business Suite**, configura **Chatfuel**, administra **Meta Ads** y mide resultados 2 veces por semana. | No responde DMs manuales del día a día. |
-| 💬 **Comunidad** | **Francisca** | Revisa copies, responde comentarios y DMs desde **Chatfuel**, anota **Inscritos** en la planilla (doble fila si compartió) y conduce el sorteo. | **No cotiza ni cierra matrículas** (deriva a Marylu). |
+| ⚙️ **TI & Marketing** | **Cristian** (administrador) | **Programa y publica** en **Meta Business Suite** el contenido aprobado, configura **Chatfuel**, administra **Meta Ads** y mide resultados 2 veces por semana. | No responde DMs manuales del día a día. |
+| 💬 **Comunidad** | **Francisca** (colaboradora) | Revisa y aprueba copies, responde y modera comentarios y DMs desde **Chatfuel**, sube historias del día, anota **Inscritos** en la planilla (doble fila si compartió) y conduce el sorteo. | **No publica el calendario** y **no cotiza ni cierra matrículas** (deriva a Marylu). |
 | 🎓 **Admisión** | **Marylu** | Recibe chats comerciales reasignados en Chatfuel, atiende WhatsApp (`< 15 min`) y contacta a no ganadores desde el **20/12**. | No responde comentarios generales ni modera el concurso. |
 
 ---
